@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Se robó 245 millones y lo agarraron | El caso Malone Lam</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <span class="logo">criptoalerta:~#</span>
+    <nav>
+      <a href="#video">El video</a>
+      <a href="#como">Cómo lo hizo</a>
+      <a href="#cronologia">Cronología</a>
+      <a href="#calculadora">¿Cuánto vale hoy?</a>
+      <a href="#protegete">Protegete</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="tag">Caso real · Ingeniería social</p>
+    <h1>Se robó 245 millones de dólares… y lo agarraron por esto</h1>
+    <p class="lead">
+      Un joven de Singapur engañó por teléfono a una sola persona y le vació
+      <strong>más de 4.100 bitcoins</strong>. Después vino la vida de lujo, y con ella, la caída.
+      Esta es la historia del video viral, con el precio de bitcoin en vivo desde la API de CoinGecko.
+    </p>
+    <div class="stats">
+      <p class="cmd">$ ./expediente --caso malone_lam</p>
+      <dl>
+        <div class="row"><dt>btc_robados</dt><dd>4.100+</dd><span class="note">// a una sola víctima</span></div>
+        <div class="row"><dt>total_robado</dt><dd>US$ 245M+</dd><span class="note">// robados y lavados por la banda</span></div>
+        <div class="row"><dt>valor_hoy</dt><dd id="hero-now">cargando…</dd><span class="note live-note">// precio en vivo</span></div>
+        <div class="row"><dt>condena_max</dt><dd>20 años</dd><span class="note">// de prisión</span></div>
+      </dl>
+      <p class="cmd ok">[OK] proceso terminado</p>
+    </div>
+    <a class="btn" href="#video">Ver el video ↓</a>
+  </section>
+
+  <section id="video" class="section">
+    <h2>El video</h2>
+    <div class="video-grid">
+      <div class="video-frame">
+        <iframe src="https://www.tiktok.com/embed/v2/7697535635040636181" title="Video de TikTok: se robó 245 millones de dólares"
+          allow="encrypted-media; fullscreen" loading="lazy"></iframe>
+        <a href="https://vt.tiktok.com/ZSswrFjbE/" target="_blank" rel="noopener" class="small">Ver en TikTok ↗</a>
+      </div>
+      <div>
+        <h3 class="sub">¿De qué trata?</h3>
+        <p class="muted">El video cuenta la historia de <strong>Malone Lam</strong>, el cabecilla de una banda que
+          robaba criptomonedas haciéndose pasar por soporte técnico. Su golpe más grande fue contra un
+          acreedor de Genesis, en Washington: más de 4.100 BTC en una sola llamada.</p>
+        <p class="muted">Lo que lo hizo viral no fue solo el robo, sino lo que pasó después: autos de lujo,
+          relojes, jets privados y noches de boliche de cientos de miles de dólares. Un nivel de gasto
+          imposible de esconder.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="como" class="section alt">
+    <h2>¿Cómo lo hizo?</h2>
+    <p class="muted">No hackeó ninguna computadora: engañó a una persona. Eso se llama <em>ingeniería social</em>.</p>
+    <div class="cards">
+      <article class="card"><span class="step">1</span><h3>La llamada</h3>
+        <p>La banda contactó a la víctima haciéndose pasar por el soporte de Google y del exchange Gemini,
+        avisando de un supuesto problema de seguridad.</p></article>
+      <article class="card"><span class="step">2</span><h3>Bajar la guardia</h3>
+        <p>La convencieron de restablecer sus protecciones de seguridad, como el segundo factor de autenticación.</p></article>
+      <article class="card"><span class="step">3</span><h3>Compartir pantalla</h3>
+        <p>Le hicieron instalar un programa para compartir pantalla. Así vieron la información que necesitaban para mover los bitcoins.</p></article>
+      <article class="card"><span class="step">4</span><h3>El vaciado</h3>
+        <p>Transfirieron más de 4.100 BTC y los pasaron por mezcladores, exchanges, billeteras puente y VPN para borrar el rastro.</p></article>
+    </div>
+  </section>
+
+  <section id="cronologia" class="section">
+    <h2>¿Por qué lo agarraron?</h2>
+    <p class="muted">Dos errores: gastar a lo grande y creer que la blockchain no deja huellas.</p>
+    <ol class="timeline">
+      <li><span class="date">18/08/2024 · El golpe</span>Roban más de 4.100 BTC a un acreedor de Genesis en Washington.</li>
+      <li><span class="date">Días siguientes · El rastro</span>El investigador ZachXBT sigue los fondos en la blockchain
+        y expone el robo. Cada movimiento queda registrado para siempre.</li>
+      <li><span class="date">Semanas siguientes · El derroche</span>Autos de lujo, relojes, jets privados, mansiones
+        alquiladas y noches de boliche carísimas. Demasiado visible para alguien sin ingresos conocidos.</li>
+      <li><span class="date">Septiembre 2024 · La caída</span>Lam es detenido en una casa alquilada en Miami.</li>
+      <li><span class="date">08/09/2026 · Culpable</span>Se declara culpable de asociación ilícita (RICO) por más de
+        USD 245 millones robados y lavados por la banda. Enfrenta hasta 20 años de prisión.</li>
+      <li><span class="date">08/12/2026 · Próxima audiencia</span>Está prevista una nueva audiencia de seguimiento.</li>
+    </ol>
+  </section>
+
+  <section id="calculadora" class="section alt">
+    <h2>¿Cuánto valen hoy esos bitcoins? <span class="live">● EN VIVO</span></h2>
+    <p class="muted">Precio actual de la API pública de CoinGecko. Se actualiza cada 60 segundos.</p>
+
+    <div class="calc">
+      <div class="calc-col">
+        <span class="muted small">Al momento del robo (ago. 2024)</span>
+        <span class="big">≈ US$ 243 M</span>
+        <span class="muted small">4.100 BTC × ~US$ 59.300 (precio aprox. de ese día)</span>
+      </div>
+      <div class="calc-arrow">→</div>
+      <div class="calc-col">
+        <span class="muted small">Hoy</span>
+        <span class="big" id="value-now">Cargando…</span>
+        <span class="muted small" id="price-now"></span>
+      </div>
+    </div>
+
+    <div class="calc-input">
+      <label for="btc">Probá con otra cantidad de BTC:</label>
+      <input id="btc" type="number" min="0" step="0.01" value="4100" />
+      <span id="btc-result" class="big"></span>
+    </div>
+
+    <div class="chart-box">
+      <div class="chart-head">
+        <h3>Bitcoin: últimos 365 días</h3>
+        <span id="btc-change" class="muted"></span>
+      </div>
+      <svg id="chart" viewBox="0 0 800 300" preserveAspectRatio="none" role="img" aria-label="Gráfico del precio de bitcoin"></svg>
+      <p class="muted small">La línea roja marca el día en que Lam se declaró culpable (8/9/2026).</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>#</th><th>Moneda</th><th>Precio</th><th>24h</th><th>7d</th><th>Cap. de mercado</th></tr>
+        </thead>
+        <tbody id="coins"><tr><td colspan="6">Cargando precios…</td></tr></tbody>
+      </table>
+    </div>
+    <p id="updated" class="muted small"></p>
+  </section>
+
+  <section id="protegete" class="section">
+    <h2>Que no te pase a vos</h2>
+    <div class="cards">
+      <article class="card"><h3>Soporte nunca llama</h3><p>Google, los exchanges y los bancos no te llaman para “proteger tu cuenta”. Si llaman, cortá y entrá vos por la app oficial.</p></article>
+      <article class="card"><h3>No compartas pantalla</h3><p>Nunca instales programas de acceso remoto porque te lo pide alguien que te contactó.</p></article>
+      <article class="card"><h3>No toques tu 2FA</h3><p>Nadie legítimo te va a pedir que desactives o restablezcas el segundo factor.</p></article>
+      <article class="card"><h3>Billetera fría</h3><p>Guardá los ahorros grandes en una hardware wallet y nunca compartas tu frase semilla.</p></article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Fuentes:
+      <a href="https://cointelegraph.com/news/malone-lam-pleads-guilty-245m-crypto-theft-conspiracy" target="_blank" rel="noopener">Cointelegraph</a> ·
+      <a href="https://cryptoslate.com/how-4100-stolen-bitcoin-bankrolled-a-life-of-private-jets-and-supercars/" target="_blank" rel="noopener">CryptoSlate</a> ·
+      <a href="https://www.helpnetsecurity.com/2026/09/09/singapore-man-pleads-guilty-245-million-crypto-theft/" target="_blank" rel="noopener">Help Net Security</a> ·
+      <a href="https://bitcoinmagazine.com/news/ringleader-in-bitcoin-theft-guilty" target="_blank" rel="noopener">Bitcoin Magazine</a>
+    </p>
+    <p>Video: <a href="https://vt.tiktok.com/ZSswrFjbE/" target="_blank" rel="noopener">TikTok</a> · Precios: <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko API</a> · No es consejo financiero.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
